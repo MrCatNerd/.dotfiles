@@ -861,7 +861,7 @@ beautiful.useless_gaps = 30
 beautiful.gap_single_client = true
 
 -- Autostart Application
-awful.spawn.with_shell("setxkbmap dvorak") -- dvorak btw
+awful.spawn.with_shell("setxkbmap us dvorak") -- dvorak btw
 awful.spawn.with_shell("picom -b --config=$HOME/.config/picom/picom.ini") -- picom git
 awful.spawn.with_shell("~/.screenlayout/homelayout.sh")
 awful.spawn.once("otd-daemon")
